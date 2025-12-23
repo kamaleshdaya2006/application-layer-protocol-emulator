@@ -1,0 +1,18 @@
+SAMPLE DOCUMENT FOR FTP TESTING
+
+This is a longer document that contains multiple paragraphs
+and demonstrates file transfer capabilities of the FTP protocol.
+
+Paragraph 1:
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+Paragraph 2:
+Ut enim ad minim veniam, quis nostrud exercitation ullamco 
+laboris nisi ut aliquip ex ea commodo consequat.
+
+Paragraph 3:
+Duis aute irure dolor in reprehenderit in voluptate velit 
+esse cillum dolore eu fugiat nulla pariatur.
+
+End of document.

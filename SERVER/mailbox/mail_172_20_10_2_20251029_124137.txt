@@ -1,0 +1,5 @@
+From: 172.20.10.2:64949
+Time: 2025-10-29 12:41:37.291042
+--------------------------------------------------
+Subject: TO check smtp protocol
+Hi, this mail to check working of emulator.

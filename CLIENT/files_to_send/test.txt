@@ -1,0 +1,10 @@
+This is a test file for FTP upload.
+
+This file will be transferred from CLIENT to SERVER using FTP protocol.
+
+Test data:
+- Line 1
+- Line 2
+- Line 3
+
+End of test file.

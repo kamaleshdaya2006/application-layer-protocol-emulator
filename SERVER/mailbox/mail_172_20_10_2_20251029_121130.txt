@@ -1,0 +1,5 @@
+From: 172.20.10.2:55348
+Time: 2025-10-29 12:11:30.218238
+--------------------------------------------------
+Subject: Hi , emulation of SMTP protocol.
+this mail is to check for emulation of smtp protocol by venkat , kamalesh and aelfric.
